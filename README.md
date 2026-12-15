@@ -202,7 +202,7 @@ ShareSpace/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ShareSpace.git
+git clone https://github.com/Debadritamandal/ShareSpace.git
 ```
 
 ### 2. Navigate to the Project
